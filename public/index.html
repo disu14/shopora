@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="Shopora — thoughtful objects designed for daily rituals. Curated footwear, audio, accessories and wearables made to last.">
+  <title>Shopora — Designed for daily rituals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announce">
+    <div class="announce-inner">
+      Complimentary delivery on orders over $100 <span>✦</span> Easy 30-day returns
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="siteHeader">
+    <a class="logo" href="#">shopora<span>®</span></a>
+    <nav id="mainNav">
+      <a href="#shop">Shop</a>
+      <a href="#story">Our story</a>
+      <a href="#support">Support</a>
+    </nav>
+    <div class="actions">
+      <button class="icon search-toggle" id="searchBtn" aria-label="Search products">⌕</button>
+      <button class="icon" id="accountBtn" aria-label="Account">◎</button>
+      <button class="bag" id="cartBtn">Bag <b id="cartCount">0</b></button>
+      <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- Search Bar -->
+  <div class="searchbar" id="searchBar">
+    <label for="searchInput">Search the collection</label>
+    <input id="searchInput" placeholder='Try "headphones" or "runner"' autocomplete="off">
+    <button id="closeSearch" aria-label="Close search">×</button>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">The new essentials</p>
+        <h1>
+          <span class="reveal-text">Designed for</span><br>
+          <span class="reveal-text" style="animation-delay:0.15s"><em>the good</em> days.</span>
+        </h1>
+        <p class="sub reveal-text" style="animation-delay:0.3s">Thoughtful objects, made to move with you — and made to last.</p>
+        <a href="#shop" class="button reveal-text" style="animation-delay:0.45s">Explore collection <span>→</span></a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=90" alt="Woman in Shopora collection" fetchpriority="high">
+        <div class="stamp">EST.<br>2024</div>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro reveal" id="story">
+      <p class="eyebrow">Curated with intention</p>
+      <h2>Better things for<br>everyday living.</h2>
+      <p>Shopora brings together functional design and lasting quality. No noise, just pieces worth keeping around.</p>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="catalog" id="shop">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2>Made for your rhythm.</h2>
+        </div>
+        <div id="filters" class="filters">
+          <button class="active" data-filter="All">All</button>
+          <button data-filter="Footwear">Footwear</button>
+          <button data-filter="Audio">Audio</button>
+          <button data-filter="Accessories">Accessories</button>
+          <button data-filter="Wearables">Wearables</button>
+        </div>
+      </div>
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+      <div class="grid reveal-stagger" id="productGrid"></div>
+    </section>
+
+    <!-- Promise / Values -->
+    <section class="promise reveal">
+      <div>
+        <span>01</span>
+        <h3>Considered design</h3>
+        <p>Made with purpose in every detail.</p>
+      </div>
+      <div>
+        <span>02</span>
+        <h3>Built to last</h3>
+        <p>Quality you can feel from day one.</p>
+      </div>
+      <div>
+        <span>03</span>
+        <h3>Easy returns</h3>
+        <p>Thirty days to decide, no pressure.</p>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter reveal">
+      <h2>Stay in the loop</h2>
+      <p>New arrivals, exclusive drops, and stories — delivered to your inbox.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset(); window.dispatchEvent(new CustomEvent('toast',{detail:'Thanks for subscribing!'}))">
+        <input type="email" placeholder="your@email.com" required aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="support">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">shopora<span>®</span></div>
+        <p>Objects for a more considered everyday. Designed with intention, built to last.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#shop">All products</a>
+        <a href="#shop">Footwear</a>
+        <a href="#shop">Audio</a>
+        <a href="#shop">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#story">Our story</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="#">Shipping info</a>
+        <a href="#">Returns</a>
+        <a href="#">Contact us</a>
+        <a href="#">FAQ</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Shopora — Made deliberately</span>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">▣</a>
+        <a href="#" aria-label="Twitter">✕</a>
+        <a href="#" aria-label="Pinterest">◉</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head">
+      <h2>Your bag <small id="itemText">0 items</small></h2>
+      <button class="close" data-close="cartDrawer">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-bottom">
+      <div class="total">
+        <span>Subtotal</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <p>Shipping and taxes calculated at checkout.</p>
+      <button id="checkoutBtn" class="button full">Checkout <span>→</span></button>
+    </div>
+  </aside>
+
+  <!-- Account Drawer -->
+  <aside class="drawer account" id="accountDrawer">
+    <div class="drawer-head">
+      <h2 id="accountTitle">Welcome back</h2>
+      <button class="close" data-close="accountDrawer">×</button>
+    </div>
+    <div id="authPanel">
+      <p class="muted">Sign in to view orders and make checkout a breeze.</p>
+      <form id="loginForm">
+        <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Password<input name="password" type="password" required placeholder="••••••••"></label>
+        <button class="button full">Sign in <span>→</span></button>
+      </form>
+      <p class="switch">New here? <button id="showRegister">Create an account</button></p>
+    </div>
+    <div id="userPanel" hidden>
+      <p class="muted" id="userName"></p>
+      <div id="orders"></div>
+      <div id="adminPanel" hidden>
+        <p class="eyebrow admin-label">Catalog manager</p>
+        <p class="muted">Add a new product to the live collection.</p>
+        <form id="productForm" class="product-form">
+          <label>Name<input name="name" required placeholder="Product name"></label>
+          <div class="form-row">
+            <label>Category<input name="category" required placeholder="Category"></label>
+            <label>Price<input name="price" type="number" min="1" step="0.01" required placeholder="0.00"></label>
+          </div>
+          <label>Image URL<input name="image" type="url" required placeholder="https://..."></label>
+          <label>Description<input name="description" required placeholder="A short product description"></label>
+          <div class="form-row">
+            <label>Badge<input name="badge" placeholder="New"></label>
+            <label>Stock<input name="stock" type="number" min="0" required value="10"></label>
+          </div>
+          <button class="button full">Publish product <span>→</span></button>
+        </form>
+      </div>
+      <button id="logoutBtn" class="outline">Sign out</button>
+    </div>
+  </aside>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
